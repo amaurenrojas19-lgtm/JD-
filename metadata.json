@@ -1,0 +1,6 @@
+{
+  "name": "JD Tasks Planner",
+  "description": "Gestor de tareas diarias, objetivos semanales, recordatorios inteligentes, calendario intuitivo y analíticas de productividad sincronizable entre dispositivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
